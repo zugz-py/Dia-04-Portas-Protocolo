@@ -1,10 +1,35 @@
-# Dia 04 Portas e Protocolos
-- Objetivo: entender portas famosas e protocolos comuns
-- HTTP — porta 80: comunicação web.
-- HTTPS — porta 443: comunicação web criptografada.
-- DNS — porta 53: resolução de nomes de domínio.
-- SSH — porta 22: acesso remoto seguro.
-- FTP — porta 21: controle de transferência de arquivos.
-- SMTP — porta 25: envio de e-mails entre servidores.
-- RDP — porta 3389: acesso remoto ao Windows.
-- Exercícios de identificação de portas e protocolos.
+# Dia 04 — Portas e protocolos de rede
+
+## Objetivo
+
+Conhecer as principais portas e protocolos utilizados na comunicação entre dispositivos e serviços de rede.
+
+## Portas e protocolos estudados
+
+| Protocolo | Porta padrão | Função |
+|---|---:|---|
+| HTTP | 80 | Comunicação web |
+| HTTPS | 443 | Comunicação web criptografada |
+| DNS | 53 | Resolução de nomes |
+| SSH | 22 | Acesso remoto seguro |
+| FTP | 21 | Controle da transferência de arquivos |
+| SMTP | 25 | Envio de e-mails entre servidores |
+| RDP | 3389 | Acesso remoto ao Windows |
+
+## Atividades realizadas
+
+- Exercícios de identificação de portas.
+- Associação entre protocolos e suas funções.
+- Revisão dos principais serviços de rede.
+
+## Dificuldades encontradas
+
+Precisei reforçar a memorização de algumas portas e a função de determinados protocolos, principalmente o SMTP.
+
+## O que aprendi
+
+Aprendi que identificar uma porta pode ajudar a compreender qual serviço está sendo utilizado em uma comunicação.
+
+Por exemplo, a porta 22 está normalmente associada ao SSH, enquanto a porta 3389 está associada ao RDP.
+
+Esses conhecimentos serão úteis durante a análise de conexões e eventos de segurança.
